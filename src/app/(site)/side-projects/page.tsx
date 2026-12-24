@@ -6,7 +6,7 @@ import { slugify } from "@/lib/site-search";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Property Voice AI, PDF-Chat, Inkstack, and Collab Whiteboard — four projects by Ajay Vishwakarma, with source and live demos.",
+    "Toolism (open source), Property Voice AI, PDF-Chat, Inkstack, and Collab Whiteboard — five projects by Ajay Vishwakarma, with source and live demos.",
   alternates: { canonical: "/side-projects" },
 };
 
@@ -46,12 +46,13 @@ export default function SideProjectsPage() {
         <small className="font-mono text-[0.5em] text-muted-foreground">({SIDE_PROJECTS.length})</small>
       </h1>
       <p className="text-foreground/65 leading-relaxed mb-8">
-        Selected work across voice systems, document intelligence, and collaborative software.
+        Selected work across open-source tooling, voice systems, document intelligence, and collaborative software.
       </p>
 
       <div className="grid gap-4 sm:grid-cols-2">
         {SIDE_PROJECTS.map((project) => {
           const meta = [
+            project.role,
             project.language,
             project.stars !== undefined ? `${project.stars.toLocaleString("en-US")} stars` : undefined,
           ].filter(Boolean);
