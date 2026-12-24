@@ -178,6 +178,11 @@ export default async function Home() {
                     {project.title}
                   </a>
                 </h3>
+                {project.role && (
+                  <p className={cn(sans, "mt-1 text-[13px] font-medium uppercase tracking-wide text-[var(--muted)]")}>
+                    {project.role}
+                  </p>
+                )}
                 <p className="mt-2 line-clamp-2 text-[16px] leading-normal">{project.summary}</p>
                 <div className={cn(sans, "mt-auto flex items-center justify-between pt-4 text-[15px]")}>
                   {/* Visual cue only: the stretched title link above handles the click. */}
