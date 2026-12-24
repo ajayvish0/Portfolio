@@ -10,6 +10,8 @@ export interface HomeProject {
   href: string;
   /** Source repository. Always the project repo, never the GitHub profile. */
   github: string;
+  /** Ajay's part in the project, shown above the summary (e.g. "Maintainer"). */
+  role?: string;
   /** Live demo. Leave it out when the project has no public deployment. */
   live?: string;
 }
@@ -48,6 +50,15 @@ export const home: HomeContent = {
     "You can see what I've built on the [projects page](/side-projects) or read my [resume](/resume). I studied Computer Science (AIML) at Oriental Institute of Science and Technology. If you're hiring or want to build something with voice AI, [get in touch](/contact).",
   ],
   projects: [
+    {
+      title: "Toolism",
+      summary:
+        "Open-source CLI and GitHub Action that measures the token cost of LLM tool and MCP schemas, cuts it safely, and gates regressions in CI.",
+      href: "https://github.com/rakeshnitb23/toolism",
+      github: "https://github.com/rakeshnitb23/toolism",
+      live: "https://pypi.org/project/toolism/",
+      role: "Maintainer",
+    },
     {
       title: "Property Voice AI",
       summary:
